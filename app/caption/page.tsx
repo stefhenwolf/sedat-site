@@ -21,6 +21,13 @@ const tools = [
     note: "Müziği Instagram'da ekle; önce Trial Reel olarak paylaş.",
   },
   {
+    name: "Reels Kutusu",
+    cta: "Reels Kutusu'nu aç",
+    href: "https://claude.ai/artifact/LuWHH13m19CzFAgQp57mGW",
+    body: "Beğendiğin Reels linkini bırak; Claude videoyu, şarkısını ve kesmelerini inceleyip senin karelerinle silentgrains versiyonunu yapsın.",
+    note: "Link ekledikten sonra Claude'a \"kutuya bak\" yaz.",
+  },
+  {
     name: "Büyüme Planı",
     cta: "Büyüme Planı'nı aç",
     href: "https://claude.ai/artifact/DT3XFydH8Hjdj4iig8toHJ",
