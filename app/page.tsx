@@ -29,6 +29,19 @@ const featuredApps = [
       { label: "Focus", value: "Comparison clarity" },
     ],
   },
+  {
+    name: "Shutterwise",
+    status: "New",
+    icon: "/shutterwise-icon.png",
+    href: "https://shutterwise.sedatpala.site",
+    description:
+      "Learn professional photography with bite-sized lessons, interactive diagrams, pro tricks and real calculators.",
+    meta: [
+      { label: "Platform", value: "iPhone / iPad" },
+      { label: "Category", value: "Education" },
+      { label: "Focus", value: "Photography skills" },
+    ],
+  },
 ];
 
 export default function Home() {

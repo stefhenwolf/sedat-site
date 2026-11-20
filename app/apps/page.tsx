@@ -48,6 +48,29 @@ const apps = [
     why:
       "The product is designed to make expensive buying decisions feel calmer, cleaner, and more trustworthy through stronger hierarchy and reduced noise.",
   },
+  {
+    number: "03",
+    name: "Shutterwise",
+    short: "Photography lessons app",
+    href: "https://shutterwise.sedatpala.site",
+    icon: "/shutterwise-icon.png",
+    status: "New",
+    description:
+      "Professional photography lessons, interactive diagrams, pro tricks and real calculators in English and Turkish.",
+    platform: "iPhone / iPad",
+    category: "Education",
+    value: "Learn by seeing",
+    currentTitle: "Shutterwise",
+    currentBody:
+      "Shutterwise is built for people who want to understand photography, not just memorize settings. Every key idea comes with a hand-drawn, often interactive diagram, plus settings recipes and short field-tested tricks.",
+    bullets: [
+      "55 lessons across 11 categories, from exposure to studio lighting.",
+      "Exposure simulator, lighting lab and depth-of-field, star and ND calculators.",
+      "Free with ads, with a one-time purchase to remove them.",
+    ],
+    why:
+      "The product matters because photography theory clicks fastest when you can see and touch it, so the app turns abstract rules into visuals you can play with.",
+  },
 ];
 
 const featured = apps[0];

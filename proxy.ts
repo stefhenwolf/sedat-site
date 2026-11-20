@@ -4,6 +4,7 @@ import { CAPTION_COOKIE, isValidToken } from "@/lib/caption-auth";
 const SUBDOMAIN_ROUTES: Record<string, string> = {
   "camerapick.sedatpala.site": "/camerapick",
   "exify.sedatpala.site": "/exify",
+  "shutterwise.sedatpala.site": "/shutterwise",
   "caption.sedatpala.site": "/caption",
 };
 
