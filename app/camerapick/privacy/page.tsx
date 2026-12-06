@@ -13,19 +13,19 @@ const sections = [
   },
   {
     title: "Data that stays on your device",
-    body: "Your settings (country, language, appearance, filters, ad settings), favorites, comparison lists, the products you follow for price alerts, and whether you bought Remove Ads. Followed products are shared with the CameraPick home screen widget through an on-device app group. None of this is sent to us; deleting the app deletes it.",
+    body: "Your settings (country, language, appearance, filters, ad settings), favorites, comparison lists, and whether you bought Remove Ads. Favorites are shared with the CameraPick home screen widget through an on-device app group. None of this is sent to us; deleting the app deletes it.",
   },
   {
     title: "Advertising: Google AdMob and User Messaging Platform",
     body: "CameraPick shows ads with Google AdMob. Google may receive device and app identifiers, your IP address, approximate location derived from it, ad interactions, crash and performance diagnostics, and your consent choices, to show and measure ads, prevent fraud and handle consent. The app asks for App Tracking Transparency permission; the advertising identifier (IDFA) is used only if you allow it, and you see the same number of ads either way. Where Google's consent message is shown (for example in the EEA, UK and Switzerland), ads are personalized only if you agree. You can change your choice in the app's settings and in iOS Settings → Privacy & Security → Tracking.",
   },
   {
-    title: "Prices, exchange rates and product photos",
-    body: "The app downloads catalog, price and price-history files from GitHub Pages (GitHub, Inc., USA) and daily exchange rates from the European Central Bank. Product photos load directly from manufacturer, retailer and photo sites such as Nikon, Sony, Canon, Akakçe and Wikimedia Commons. Each of these services receives your IP address and standard request data. Store links open in your browser and are covered by the store's own policy.",
+    title: "Featured products and product photos",
+    body: "The app downloads a list of featured products from GitHub Pages (GitHub, Inc., USA). Product photos load directly from manufacturer websites such as Sony, Nikon, Fujifilm, Panasonic, Sigma and Tamron, and from Wikimedia Commons. Each of these services receives your IP address and standard request data. CameraPick does not show prices and does not sell products.",
   },
   {
-    title: "Price alerts and notifications",
-    body: "Price alerts are checked on your device: the app downloads the public price list in the background and compares it with the products you follow. Your list is never sent anywhere. Notifications are local, so no push token is sent to us. You can turn them off in iOS Settings.",
+    title: "Notifications",
+    body: "CameraPick does not send notifications and does not use push tokens.",
   },
   {
     title: "Purchases and analytics",
@@ -56,11 +56,11 @@ const sectionsTr = [
   },
   {
     title: "Cihazınızda kalan veriler",
-    body: "Ayarlarınız (ülke, dil, görünüm, filtreler, reklam ayarları), favorileriniz, karşılaştırma listeleriniz, fiyat alarmı için takip ettiğiniz ürünler ve Reklamları Kaldır satın alımının durumu. Takip edilen ürünler cihaz içindeki uygulama grubu aracılığıyla CameraPick widget'ıyla paylaşılır. Bunlar bize gönderilmez; uygulamayı sildiğinizde silinir.",
+    body: "Ayarlarınız (ülke, dil, görünüm, filtreler, reklam ayarları), favorileriniz, karşılaştırma listeleriniz ve Reklamları Kaldır satın alımının durumu. Favoriler cihaz içindeki uygulama grubu aracılığıyla CameraPick widget'ıyla paylaşılır. Bunlar bize gönderilmez; uygulamayı sildiğinizde silinir.",
   },
   {
     title: "İşlenen veriler, amaçları ve aktarıldığı taraflar",
-    body: "Reklam: Google AdMob ve Google User Messaging Platform; cihaz ve uygulama tanımlayıcıları, IP adresi, IP adresinden çıkarılan yaklaşık konum, reklam etkileşimleri, çökme ve performans bilgileri ile onay tercihlerinizi reklam gösterimi, ölçümü, sahtekârlığın önlenmesi ve onay yönetimi amacıyla alabilir. Fiyatlar: katalog, fiyat ve fiyat geçmişi dosyaları GitHub Pages'tan (GitHub, Inc., ABD), döviz kurları Avrupa Merkez Bankası'ndan indirilir. Ürün fotoğrafları Nikon, Sony, Canon, Akakçe, Wikimedia Commons gibi üretici, mağaza ve fotoğraf sitelerinden doğrudan yüklenir. Bu hizmetlerin her biri IP adresinizi ve standart bağlantı bilgilerini alır. Satın alımlar Apple tarafından işlenir; ödeme bilgileriniz bize ulaşmaz.",
+    body: "Reklam: Google AdMob ve Google User Messaging Platform; cihaz ve uygulama tanımlayıcıları, IP adresi, IP adresinden çıkarılan yaklaşık konum, reklam etkileşimleri, çökme ve performans bilgileri ile onay tercihlerinizi reklam gösterimi, ölçümü, sahtekârlığın önlenmesi ve onay yönetimi amacıyla alabilir. Öne çıkan ürünler listesi GitHub Pages'tan (GitHub, Inc., ABD) indirilir. Ürün fotoğrafları Sony, Nikon, Fujifilm, Panasonic, Sigma, Tamron gibi üretici sitelerinden ve Wikimedia Commons'tan doğrudan yüklenir. CameraPick fiyat göstermez ve ürün satmaz. Bu hizmetlerin her biri IP adresinizi ve standart bağlantı bilgilerini alır. Satın alımlar Apple tarafından işlenir; ödeme bilgileriniz bize ulaşmaz.",
   },
   {
     title: "İzleme izni ve reklam tercihleri",
@@ -75,8 +75,8 @@ const sectionsTr = [
     body: "Google ve GitHub verileri ABD'de ve başka ülkelerde işler; görsel sunucuları farklı ülkelerde bulunabilir. Bu aktarımlar KVKK'nın 9. maddesine uygun olarak hizmet sağlayıcıların standart sözleşmeleri ve gerektiğinde açık rızanız ile yapılır. Kişisel verilerinizi biz saklamayız; üçüncü taraflar kendi politikalarına göre saklar.",
   },
   {
-    title: "Fiyat alarmları, bildirimler ve analitik",
-    body: "Fiyat alarmları cihazınızda kontrol edilir; takip listeniz hiçbir yere gönderilmez. Bildirimler yereldir ve iOS Ayarları'ndan kapatılabilir. Üçüncü taraf analitik aracı kullanılmaz; kullanım olayları yalnızca cihazın kendi kayıtlarına yazılır.",
+    title: "Bildirimler ve analitik",
+    body: "CameraPick bildirim göndermez. Üçüncü taraf analitik aracı kullanılmaz; kullanım olayları yalnızca cihazın kendi kayıtlarına yazılır.",
   },
   {
     title: "KVKK 11. madde kapsamındaki haklarınız",
@@ -108,7 +108,7 @@ export default function CameraPickPrivacyPage() {
             CameraPick Privacy Policy
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-8 text-foreground/72">
-            Last updated: December 6, 2026. This policy explains what
+            Last updated: December 7, 2026. This policy explains what
             information CameraPick uses, why, and the choices you have.{" "}
             <a href="#tr" className="font-semibold text-accent">
               Türkçe / KVKK Aydınlatma Metni ↓
@@ -144,7 +144,7 @@ export default function CameraPickPrivacyPage() {
             KVKK Aydınlatma Metni ve Gizlilik Politikası
           </h2>
           <p className="mt-4 text-sm leading-7 text-foreground/72">
-            Son güncelleme: 6 Aralık 2026
+            Son güncelleme: 7 Aralık 2026
           </p>
           <div className="mt-8 space-y-4">
             {sectionsTr.map((section) => (

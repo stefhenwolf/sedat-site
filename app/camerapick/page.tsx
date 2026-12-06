@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "CameraPick",
   description:
-    "Discover cameras and lenses, compare models side by side, and check official price references with country-based support.",
+    "Discover cameras and lenses, compare models side by side, and find the right gear with a quick camera finder.",
 };
 
 const features = [
@@ -14,7 +14,7 @@ const features = [
   "Compare products side by side",
   "Save favorites for later",
   "Open official product links directly",
-  "Refresh official pricing data",
+  "Find compatible lenses for each mount",
 ];
 
 const highlights = [
@@ -24,9 +24,9 @@ const highlights = [
     body: "Built for people researching their next camera or lens and wanting a cleaner way to explore real options.",
   },
   {
-    eyebrow: "Support",
-    title: "Country-based pricing support",
-    body: "Official price references and regional context help users compare gear with a more realistic purchase lens.",
+    eyebrow: "Finder",
+    title: "Answers in four questions",
+    body: "The camera and lens finders turn how you shoot into a short list of models worth a closer look.",
   },
   {
     eyebrow: "Platforms",
@@ -86,9 +86,8 @@ export default function CameraPickPage() {
                 </h1>
                 <p className="mt-8 max-w-2xl text-base leading-8 text-foreground/72 sm:text-lg">
                   CameraPick helps users compare models, review key
-                  specifications, explore detailed product pages, and check
-                  official price references with country-based pricing and
-                  language support.
+                  specifications, explore detailed product pages, and find
+                  lenses that fit each camera, in six languages.
                 </p>
               </div>
 
