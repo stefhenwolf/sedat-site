@@ -20,8 +20,8 @@ const sections = [
     body: "CameraPick shows ads with Google AdMob. Google may receive device and app identifiers, your IP address, approximate location derived from it, ad interactions, crash and performance diagnostics, and your consent choices, to show and measure ads, prevent fraud and handle consent. The app asks for App Tracking Transparency permission; the advertising identifier (IDFA) is used only if you allow it, and you see the same number of ads either way. Where Google's consent message is shown (for example in the EEA, UK and Switzerland), ads are personalized only if you agree. You can change your choice in the app's settings and in iOS Settings → Privacy & Security → Tracking.",
   },
   {
-    title: "Featured products and product photos",
-    body: "The app downloads a list of featured products from GitHub Pages (GitHub, Inc., USA). Product photos load directly from manufacturer websites such as Sony, Nikon, Fujifilm, Panasonic, Sigma and Tamron, and from Wikimedia Commons. Each of these services receives your IP address and standard request data. CameraPick does not show prices and does not sell products.",
+    title: "Catalog, prices and photos",
+    body: "The camera and lens catalog is built into the app, so browsing it sends no network requests. CameraPick does not show prices or product photos and does not sell products.",
   },
   {
     title: "Notifications",
@@ -37,7 +37,7 @@ const sections = [
   },
   {
     title: "International transfers and retention",
-    body: "Google and GitHub process data in the United States and other countries, relying on safeguards such as the EU Standard Contractual Clauses and the EU–U.S. Data Privacy Framework. Image hosts may be in any country. We do not store your personal data; third parties keep data under their own policies (policies.google.com/privacy, docs.github.com/site-policy, apple.com/legal/privacy).",
+    body: "Google processes data in the United States and other countries, relying on safeguards such as the EU Standard Contractual Clauses and the EU–U.S. Data Privacy Framework. We do not store your personal data; third parties keep data under their own policies (policies.google.com/privacy, apple.com/legal/privacy).",
   },
   {
     title: "Your rights",
@@ -60,7 +60,7 @@ const sectionsTr = [
   },
   {
     title: "İşlenen veriler, amaçları ve aktarıldığı taraflar",
-    body: "Reklam: Google AdMob ve Google User Messaging Platform; cihaz ve uygulama tanımlayıcıları, IP adresi, IP adresinden çıkarılan yaklaşık konum, reklam etkileşimleri, çökme ve performans bilgileri ile onay tercihlerinizi reklam gösterimi, ölçümü, sahtekârlığın önlenmesi ve onay yönetimi amacıyla alabilir. Öne çıkan ürünler listesi GitHub Pages'tan (GitHub, Inc., ABD) indirilir. Ürün fotoğrafları Sony, Nikon, Fujifilm, Panasonic, Sigma, Tamron gibi üretici sitelerinden ve Wikimedia Commons'tan doğrudan yüklenir. CameraPick fiyat göstermez ve ürün satmaz. Bu hizmetlerin her biri IP adresinizi ve standart bağlantı bilgilerini alır. Satın alımlar Apple tarafından işlenir; ödeme bilgileriniz bize ulaşmaz.",
+    body: "Reklam: Google AdMob ve Google User Messaging Platform; cihaz ve uygulama tanımlayıcıları, IP adresi, IP adresinden çıkarılan yaklaşık konum, reklam etkileşimleri, çökme ve performans bilgileri ile onay tercihlerinizi reklam gösterimi, ölçümü, sahtekârlığın önlenmesi ve onay yönetimi amacıyla alabilir. Kamera ve lens kataloğu uygulamanın içindedir; katalogda gezinmek internet isteği göndermez. CameraPick fiyat veya ürün fotoğrafı göstermez ve ürün satmaz. Satın alımlar Apple tarafından işlenir; ödeme bilgileriniz bize ulaşmaz.",
   },
   {
     title: "İzleme izni ve reklam tercihleri",
@@ -72,7 +72,7 @@ const sectionsTr = [
   },
   {
     title: "Yurt dışına aktarım ve saklama süresi",
-    body: "Google ve GitHub verileri ABD'de ve başka ülkelerde işler; görsel sunucuları farklı ülkelerde bulunabilir. Bu aktarımlar KVKK'nın 9. maddesine uygun olarak hizmet sağlayıcıların standart sözleşmeleri ve gerektiğinde açık rızanız ile yapılır. Kişisel verilerinizi biz saklamayız; üçüncü taraflar kendi politikalarına göre saklar.",
+    body: "Google verileri ABD'de ve başka ülkelerde işler. Bu aktarımlar KVKK'nın 9. maddesine uygun olarak hizmet sağlayıcıların standart sözleşmeleri ve gerektiğinde açık rızanız ile yapılır. Kişisel verilerinizi biz saklamayız; üçüncü taraflar kendi politikalarına göre saklar.",
   },
   {
     title: "Bildirimler ve analitik",
