@@ -71,6 +71,29 @@ const apps = [
     why:
       "The product matters because photography theory clicks fastest when you can see and touch it, so the app turns abstract rules into visuals you can play with.",
   },
+  {
+    number: "04",
+    name: "OpticIQ",
+    short: "Photo analysis app",
+    href: "https://opticiq.sedatpala.site",
+    icon: "/opticiq-icon.png",
+    status: "New",
+    description:
+      "On-device photo analysis: sharpness, exposure, noise, color and composition, with RAW support, in English and Turkish.",
+    platform: "iPhone",
+    category: "Photo & Video",
+    value: "Know what to fix",
+    currentTitle: "OpticIQ",
+    currentBody:
+      "OpticIQ is built for photographers who want honest technical feedback. It scores each photo, recognizes what is in the frame and explains what to change next time.",
+    bullets: [
+      "Sharpness map, noise, exposure, color and composition scores.",
+      "Recognizes 1,300+ objects and scenes; true RAW decoding.",
+      "Monthly OpticIQ Pro subscription with a 3-day free trial. No ads.",
+    ],
+    why:
+      "The product matters because most photographers can tell a shot feels off but not why; OpticIQ turns that hunch into specific, fixable findings.",
+  },
 ];
 
 const featured = apps[0];

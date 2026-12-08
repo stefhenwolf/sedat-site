@@ -42,6 +42,19 @@ const featuredApps = [
       { label: "Focus", value: "Photography skills" },
     ],
   },
+  {
+    name: "OpticIQ",
+    status: "New",
+    icon: "/opticiq-icon.png",
+    href: "https://opticiq.sedatpala.site",
+    description:
+      "Analyze sharpness, exposure, noise, color and composition on device, with RAW support and a built-in shooting coach.",
+    meta: [
+      { label: "Platform", value: "iPhone" },
+      { label: "Category", value: "Photo & Video" },
+      { label: "Focus", value: "Technical feedback" },
+    ],
+  },
 ];
 
 export default function Home() {

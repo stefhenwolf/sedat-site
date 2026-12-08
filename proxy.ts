@@ -6,6 +6,7 @@ const SUBDOMAIN_ROUTES: Record<string, string> = {
   "exify.sedatpala.site": "/exify",
   "shutterwise.sedatpala.site": "/shutterwise",
   "caption.sedatpala.site": "/caption",
+  "opticiq.sedatpala.site": "/opticiq",
 };
 
 const ASSET_PREFIXES = ["/_next", "/favicon.ico", "/robots.txt", "/sitemap.xml"];
