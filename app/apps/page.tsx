@@ -94,6 +94,29 @@ const apps = [
     why:
       "The product matters because most photographers can tell a shot feels off but not why; OpticIQ turns that hunch into specific, fixable findings.",
   },
+  {
+    number: "05",
+    name: "Snapsy",
+    short: "AI pose & photo coach",
+    href: "https://snapsy.sedatpala.site",
+    icon: "/snapsy-icon.png",
+    status: "New",
+    description:
+      "A live camera coach for people, groups and every scene, with auto-shutter, in English and Turkish.",
+    platform: "iPhone",
+    category: "Photo & Video",
+    value: "Get the shot right",
+    currentTitle: "Snapsy",
+    currentBody:
+      "Snapsy is built for anyone who wants better photos of people without a photographer. It overlays a pose or group layout on the camera, coaches you by voice and takes the shot when everything lines up.",
+    bullets: [
+      "24 poses, 10 group layouts and 29 composition guides.",
+      "Face-based exposure, ProRAW, Live Photo and full EXIF.",
+      "Free to start; Snapsy Pro weekly, yearly or lifetime. No ads.",
+    ],
+    why:
+      "The product matters because most people know a photo of them looks off but not how to stand or frame it; Snapsy shows them, live.",
+  },
 ];
 
 const featured = apps[0];

@@ -55,6 +55,19 @@ const featuredApps = [
       { label: "Focus", value: "Technical feedback" },
     ],
   },
+  {
+    name: "Snapsy",
+    status: "New",
+    icon: "/snapsy-icon.png",
+    href: "https://snapsy.sedatpala.site",
+    description:
+      "A live AI pose and photo coach: pose silhouettes, group layouts, composition guides and face-based exposure, all on device.",
+    meta: [
+      { label: "Platform", value: "iPhone" },
+      { label: "Category", value: "Photo & Video" },
+      { label: "Focus", value: "Live coaching" },
+    ],
+  },
 ];
 
 export default function Home() {
